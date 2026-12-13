@@ -1,3 +1,3 @@
 :local msg
-:set msg "GEOIP_RU: no changes (2026-12-12T18:03:06Z)"
+:set msg "GEOIP_RU: +40 -23 (2026-12-13T17:31:13Z)"
 :log info $msg

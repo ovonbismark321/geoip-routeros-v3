@@ -1,6 +1,6 @@
 # -----------------------------------------------------------------------------
 # GEOIP RouterOS
-# Generation: 149
+# Generation: 150
 # -----------------------------------------------------------------------------
 
 /ip firewall address-list
@@ -157,6 +157,7 @@ add list=GEOIP_RU address=109.68.200.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=109.68.208.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=109.68.72.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=109.69.16.0/20 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=109.69.176.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=109.69.72.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=109.70.184.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=109.70.24.0/21 comment=GEOIP_RU_Auto
@@ -205,7 +206,9 @@ add list=GEOIP_RU address=111.88.192.0/19 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=111.88.224.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=111.88.240.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=111.88.78.0/24 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=111.88.80.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=111.88.96.0/19 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=115.186.6.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=128.0.106.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=128.0.128.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=128.0.160.0/21 comment=GEOIP_RU_Auto
@@ -239,6 +242,9 @@ add list=GEOIP_RU address=130.49.164.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=130.49.172.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=130.49.176.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=130.49.192.0/18 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=130.78.192.0/20 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=130.78.208.0/21 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=130.78.248.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=131.117.216.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=131.222.134.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=131.222.202.0/24 comment=GEOIP_RU_Auto
@@ -267,7 +273,13 @@ add list=GEOIP_RU address=136.234.124.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=136.234.126.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=136.234.64.0/19 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=136.234.96.0/20 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=137.22.144.0/20 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=137.22.144.0/21 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=137.22.153.0/24 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=137.22.154.0/23 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=137.22.156.0/22 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=137.44.228.0/22 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=137.44.232.0/21 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=137.44.240.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=138.16.128.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=138.16.136.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=138.16.140.0/22 comment=GEOIP_RU_Auto
@@ -281,6 +293,8 @@ add list=GEOIP_RU address=139.28.180.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=139.28.52.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=139.28.72.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=139.45.224.0/19 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=140.225.112.0/20 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=140.225.176.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=141.0.176.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=141.101.151.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=141.101.152.0/24 comment=GEOIP_RU_Auto
@@ -347,6 +361,7 @@ add list=GEOIP_RU address=146.255.192.0/19 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=146.66.160.0/19 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=146.66.192.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=146.66.8.0/21 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=147.138.224.0/19 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=147.45.0.0/16 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=147.78.180.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=147.78.188.0/22 comment=GEOIP_RU_Auto
@@ -372,6 +387,7 @@ add list=GEOIP_RU address=151.237.240.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=151.248.112.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=151.252.104.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=151.252.64.0/19 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=152.228.112.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=152.89.108.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=152.89.132.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=152.89.196.0/24 comment=GEOIP_RU_Auto
@@ -415,8 +431,8 @@ add list=GEOIP_RU address=157.22.252.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=157.22.254.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=157.228.73.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=157.228.76.0/22 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=157.228.96.0/23 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=157.228.98.0/24 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=157.228.80.0/22 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=157.228.96.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=158.160.0.0/16 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=158.250.0.0/16 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=158.255.0.0/21 comment=GEOIP_RU_Auto
@@ -434,6 +450,7 @@ add list=GEOIP_RU address=159.194.208.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=159.194.224.0/19 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=159.200.128.0/18 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=159.200.200.0/23 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=159.200.80.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=159.253.120.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=159.253.168.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=159.255.0.0/19 comment=GEOIP_RU_Auto
@@ -463,7 +480,6 @@ add list=GEOIP_RU address=168.222.192.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=168.222.224.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=171.22.180.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=171.22.212.0/22 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=171.22.236.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=171.22.242.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=171.22.72.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=171.25.164.0/22 comment=GEOIP_RU_Auto
@@ -620,8 +636,11 @@ add list=GEOIP_RU address=176.121.16.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=176.121.192.0/19 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=176.121.48.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=176.121.60.0/22 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=176.122.16.0/20 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=176.122.16.0/23 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=176.122.19.0/24 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=176.122.20.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=176.122.200.0/21 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=176.122.24.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=176.122.247.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=176.122.248.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=176.122.48.0/20 comment=GEOIP_RU_Auto
@@ -932,6 +951,7 @@ add list=GEOIP_RU address=185.1.0.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=185.1.117.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=185.1.118.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=185.1.13.0/24 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=185.1.16.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=185.1.162.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=185.1.165.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=185.1.19.0/24 comment=GEOIP_RU_Auto
@@ -1058,6 +1078,7 @@ add list=GEOIP_RU address=185.117.244.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=185.117.28.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=185.118.126.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=185.118.164.0/22 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=185.118.62.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=185.118.64.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=185.119.0.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=185.119.56.0/22 comment=GEOIP_RU_Auto
@@ -2402,6 +2423,7 @@ add list=GEOIP_RU address=188.92.192.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=188.92.216.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=188.92.24.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=188.92.240.0/21 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=188.92.28.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=188.93.104.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=188.93.128.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=188.93.16.0/20 comment=GEOIP_RU_Auto
@@ -2931,6 +2953,7 @@ add list=GEOIP_RU address=193.254.0.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=193.254.16.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=193.254.208.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=193.254.224.0/22 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=193.254.232.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=193.254.248.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=193.254.3.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=193.26.122.0/24 comment=GEOIP_RU_Auto
@@ -3278,6 +3301,7 @@ add list=GEOIP_RU address=194.169.192.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=194.169.247.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=194.169.250.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=194.169.255.0/24 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=194.169.50.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=194.169.56.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=194.176.100.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=194.176.114.0/24 comment=GEOIP_RU_Auto
@@ -3892,7 +3916,8 @@ add list=GEOIP_RU address=195.62.48.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=195.62.52.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=195.62.58.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=195.62.6.0/23 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=195.62.60.0/22 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=195.62.61.0/24 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=195.62.62.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=195.62.70.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=195.62.78.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=195.62.92.0/23 comment=GEOIP_RU_Auto
@@ -4276,6 +4301,7 @@ add list=GEOIP_RU address=213.167.192.0/19 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=213.167.32.0/19 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=213.168.128.0/19 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=213.168.32.0/19 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=213.170.192.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=213.170.220.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=213.170.64.0/18 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=213.171.0.0/18 comment=GEOIP_RU_Auto
@@ -4451,23 +4477,12 @@ add list=GEOIP_RU address=217.195.208.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=217.195.64.0/19 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=217.195.96.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=217.196.96.0/20 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=217.197.0.0/23 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=217.197.0.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=217.197.107.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=217.197.112.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=217.197.172.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=217.197.192.0/20 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=217.197.2.0/28 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=217.197.2.128/25 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=217.197.2.16/31 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=217.197.2.18/32 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=217.197.2.20/30 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=217.197.2.24/29 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=217.197.2.32/27 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=217.197.2.64/26 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=217.197.224.0/19 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=217.197.3.0/24 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=217.197.4.0/22 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=217.197.8.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=217.198.0.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=217.198.160.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=217.198.80.0/20 comment=GEOIP_RU_Auto
@@ -7161,6 +7176,7 @@ add list=GEOIP_RU address=91.207.146.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.207.170.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.207.180.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.207.183.0/24 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=91.207.218.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.207.224.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.207.238.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.207.24.0/22 comment=GEOIP_RU_Auto
@@ -7281,6 +7297,7 @@ add list=GEOIP_RU address=91.211.76.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.211.80.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.211.92.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.212.118.0/24 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=91.212.133.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.212.137.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.212.146.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.212.150.0/23 comment=GEOIP_RU_Auto
@@ -7440,6 +7457,7 @@ add list=GEOIP_RU address=91.217.8.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.218.100.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.218.108.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.218.112.0/21 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=91.218.120.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.218.128.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.218.144.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.218.16.0/22 comment=GEOIP_RU_Auto
@@ -7456,7 +7474,7 @@ add list=GEOIP_RU address=91.218.92.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.219.117.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.219.12.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.219.124.0/22 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=91.219.136.0/22 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=91.219.136.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.219.148.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.219.156.0/22 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.219.160.0/21 comment=GEOIP_RU_Auto
@@ -7540,6 +7558,7 @@ add list=GEOIP_RU address=91.221.36.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.221.42.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.221.48.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.221.56.0/23 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=91.221.6.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.221.68.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.221.70.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.221.90.0/23 comment=GEOIP_RU_Auto
@@ -8071,7 +8090,6 @@ add list=GEOIP_RU address=91.241.160.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.241.182.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.241.184.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.241.22.0/24 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=91.241.4.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.241.43.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.241.45.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=91.241.46.0/23 comment=GEOIP_RU_Auto
@@ -8290,7 +8308,7 @@ add list=GEOIP_RU address=93.157.40.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=93.157.56.0/23 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=93.157.59.0/24 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=93.157.60.0/22 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=93.157.8.0/22 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=93.157.8.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=93.158.128.0/18 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=93.158.192.0/21 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=93.158.224.0/21 comment=GEOIP_RU_Auto
@@ -8482,8 +8500,7 @@ add list=GEOIP_RU address=94.158.32.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=94.158.96.0/19 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=94.159.0.0/17 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=94.180.0.0/15 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=94.187.192.0/21 comment=GEOIP_RU_Auto
-add list=GEOIP_RU address=94.187.200.0/22 comment=GEOIP_RU_Auto
+add list=GEOIP_RU address=94.187.192.0/20 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=94.188.0.0/17 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=94.19.0.0/16 comment=GEOIP_RU_Auto
 add list=GEOIP_RU address=94.190.0.0/17 comment=GEOIP_RU_Auto
